@@ -1,13 +1,13 @@
 {
   "version": 8,
-  "last_updated": "2026-11-28T04:44:19.036820+00:00",
-  "job_count": 1484,
+  "last_updated": "2026-11-29T03:44:58.076601+00:00",
+  "job_count": 1475,
   "sector_counts": {
-    "industry": 1400,
+    "industry": 1391,
     "academia": 84
   },
   "source_counts": {
-    "LinkedIn": 1339,
+    "LinkedIn": 1330,
     "HigherEdJobs": 82,
     "SmartRecruiters": 61,
     "University of Florida": 1,
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 402,
+      "count": 369,
       "ok": true,
-      "note": "9/10 searches responded"
+      "note": "8/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -76,15 +76,9 @@
     }
   ],
   "validation": {
-    "rejected_current_count": 144,
+    "rejected_current_count": 143,
     "rejected_old_count": 0,
     "recent_rejections": [
-      {
-        "title": "Post Doctoral Fellow",
-        "domain": "higheredjobs.com",
-        "source": "HigherEdJobs",
-        "reason": "title does not look like a job"
-      },
       {
         "title": "Genotyping Scheduling Specialist",
         "domain": "jobs.smartrecruiters.com",
@@ -228,11 +222,18 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
+      },
+      {
+        "title": "Liquid Plant Operator",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
-    "LinkedIn 'horticulture research scientist': HTTPError",
+    "LinkedIn 'controlled environment agriculture scientist': HTTPError",
+    "LinkedIn 'field development scientist agriculture': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
