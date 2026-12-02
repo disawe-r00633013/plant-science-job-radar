@@ -1,13 +1,13 @@
 {
   "version": 8,
-  "last_updated": "2026-12-01T11:50:42.331517+00:00",
-  "job_count": 1448,
+  "last_updated": "2026-12-02T18:13:32.797061+00:00",
+  "job_count": 1461,
   "sector_counts": {
-    "industry": 1368,
+    "industry": 1381,
     "academia": 80
   },
   "source_counts": {
-    "LinkedIn": 1310,
+    "LinkedIn": 1323,
     "HigherEdJobs": 78,
     "SmartRecruiters": 58,
     "University of Florida": 1,
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 2,
+      "count": 1,
       "ok": true,
       "note": ""
     },
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 350,
+      "count": 395,
       "ok": true,
-      "note": "8/10 searches responded"
+      "note": "9/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -70,19 +70,19 @@
     },
     {
       "name": "SmartRecruiters ATS",
-      "count": 158,
+      "count": 156,
       "ok": true,
       "note": ""
     }
   ],
   "validation": {
-    "rejected_current_count": 146,
+    "rejected_current_count": 144,
     "rejected_old_count": 0,
     "recent_rejections": [
       {
-        "title": "Post Doctoral Fellow",
-        "domain": "higheredjobs.com",
-        "source": "HigherEdJobs",
+        "title": "Production Technician 1",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
         "reason": "title does not look like a job"
       },
       {
@@ -170,12 +170,6 @@
         "reason": "title does not look like a job"
       },
       {
-        "title": "Genotyping Scheduling Specialist",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
         "title": "Automation Specialist",
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
@@ -228,12 +222,17 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
+      },
+      {
+        "title": "Senior Greenhouse & Controlled Environment Operations Analyst",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
-    "LinkedIn 'postharvest scientist': HTTPError",
-    "LinkedIn 'controlled environment agriculture scientist': HTTPError",
+    "LinkedIn 'crop protection research scientist': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
