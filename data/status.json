@@ -1,13 +1,13 @@
 {
   "version": 8,
-  "last_updated": "2026-12-02T18:13:32.797061+00:00",
-  "job_count": 1461,
+  "last_updated": "2026-12-03T22:06:55.807711+00:00",
+  "job_count": 1466,
   "sector_counts": {
-    "industry": 1381,
+    "industry": 1386,
     "academia": 80
   },
   "source_counts": {
-    "LinkedIn": 1323,
+    "LinkedIn": 1328,
     "HigherEdJobs": 78,
     "SmartRecruiters": 58,
     "University of Florida": 1,
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "note": ""
     },
@@ -34,7 +34,7 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 395,
+      "count": 405,
       "ok": true,
       "note": "9/10 searches responded"
     },
@@ -70,15 +70,39 @@
     },
     {
       "name": "SmartRecruiters ATS",
-      "count": 156,
+      "count": 159,
       "ok": true,
       "note": ""
     }
   ],
   "validation": {
-    "rejected_current_count": 144,
+    "rejected_current_count": 148,
     "rejected_old_count": 0,
     "recent_rejections": [
+      {
+        "title": "IFSCLCU Operator 3",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "Group Lead, Regulatory Strategy",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "Wheat Early-Stage Breeding Summer Intern",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "District Manager",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
       {
         "title": "Production Technician 1",
         "domain": "jobs.smartrecruiters.com",
@@ -204,35 +228,11 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
-      },
-      {
-        "title": "Genotyping Quality and Implementation Specialist",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
-        "title": "Retail Representative",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
-        "title": "AgriEdge Specialist",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
-        "title": "Senior Greenhouse & Controlled Environment Operations Analyst",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
-    "LinkedIn 'crop protection research scientist': HTTPError",
+    "LinkedIn 'plant pathology scientist': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
