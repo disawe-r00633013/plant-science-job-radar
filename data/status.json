@@ -1,14 +1,14 @@
 {
   "version": 8,
-  "last_updated": "2026-12-04T11:32:40.565404+00:00",
-  "job_count": 1463,
+  "last_updated": "2026-12-05T04:22:31.157641+00:00",
+  "job_count": 1457,
   "sector_counts": {
-    "industry": 1385,
-    "academia": 78
+    "industry": 1378,
+    "academia": 79
   },
   "source_counts": {
-    "LinkedIn": 1327,
-    "HigherEdJobs": 76,
+    "LinkedIn": 1320,
+    "HigherEdJobs": 77,
     "SmartRecruiters": 58,
     "University of Florida": 1,
     "AcademicJobsOnline": 1
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 0,
+      "count": 2,
       "ok": true,
       "note": ""
     },
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 410,
+      "count": 357,
       "ok": true,
-      "note": "9/10 searches responded"
+      "note": "8/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -76,9 +76,15 @@
     }
   ],
   "validation": {
-    "rejected_current_count": 148,
+    "rejected_current_count": 149,
     "rejected_old_count": 0,
     "recent_rejections": [
+      {
+        "title": "Postdoctoral Fellow in Maize Stalk Lodging - Department of Genetics and Biochemistry",
+        "domain": "higheredjobs.com",
+        "source": "HigherEdJobs",
+        "reason": "title does not look like a job"
+      },
       {
         "title": "IFSCLCU Operator 3",
         "domain": "jobs.smartrecruiters.com",
@@ -222,17 +228,12 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
-      },
-      {
-        "title": "Golden Harvest Sales Representative",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
     "LinkedIn 'plant health scientist': HTTPError",
+    "LinkedIn 'postharvest scientist': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
