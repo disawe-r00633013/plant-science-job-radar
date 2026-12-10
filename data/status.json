@@ -1,13 +1,13 @@
 {
   "version": 8,
-  "last_updated": "2026-12-09T07:41:40.532150+00:00",
-  "job_count": 1430,
+  "last_updated": "2026-12-10T11:17:13.016757+00:00",
+  "job_count": 1422,
   "sector_counts": {
-    "industry": 1350,
+    "industry": 1342,
     "academia": 80
   },
   "source_counts": {
-    "LinkedIn": 1293,
+    "LinkedIn": 1285,
     "SmartRecruiters": 57,
     "HigherEdJobs": 78,
     "University of Florida": 1,
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 0,
+      "count": 2,
       "ok": true,
       "note": ""
     },
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 322,
+      "count": 197,
       "ok": true,
-      "note": "7/10 searches responded"
+      "note": "4/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -70,15 +70,39 @@
     },
     {
       "name": "SmartRecruiters ATS",
-      "count": 157,
+      "count": 156,
       "ok": true,
       "note": ""
     }
   ],
   "validation": {
-    "rejected_current_count": 146,
+    "rejected_current_count": 147,
     "rejected_old_count": 0,
     "recent_rejections": [
+      {
+        "title": "Postdoctoral Fellow in Maize Stalk Lodging - Department of Genetics and Biochemistry",
+        "domain": "higheredjobs.com",
+        "source": "HigherEdJobs",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "Enterprise Digital Product Specialist",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "Infrastructure Lead",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "District Manager",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
       {
         "title": "R&D Portfolio Intelligence & Analytics Lead",
         "domain": "jobs.smartrecruiters.com",
@@ -86,19 +110,7 @@
         "reason": "title does not look like a job"
       },
       {
-        "title": "Golden Harvest Sales Representative",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
         "title": "HSE Environmental Engineer",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
-        "title": "Golden Harvest Sales Representative",
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
@@ -117,12 +129,6 @@
       },
       {
         "title": "Wheat Early-Stage Breeding Summer Intern",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
-        "title": "District Manager",
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
@@ -222,19 +228,16 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
-      },
-      {
-        "title": "Greenhouse Seed Production Lead",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
     "LinkedIn 'plant pathology scientist': HTTPError",
+    "LinkedIn 'plant health scientist': HTTPError",
     "LinkedIn 'crop protection research scientist': HTTPError",
     "LinkedIn 'horticulture research scientist': HTTPError",
+    "LinkedIn 'field development scientist agriculture': HTTPError",
+    "LinkedIn 'product development scientist agriculture': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
