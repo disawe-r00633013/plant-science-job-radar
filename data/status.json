@@ -1,15 +1,15 @@
 {
   "version": 8,
-  "last_updated": "2026-12-20T01:56:14.483276+00:00",
-  "job_count": 1406,
+  "last_updated": "2026-12-21T02:04:40.836465+00:00",
+  "job_count": 1395,
   "sector_counts": {
-    "industry": 1344,
+    "industry": 1333,
     "academia": 62
   },
   "source_counts": {
-    "LinkedIn": 1287,
+    "LinkedIn": 1277,
     "HigherEdJobs": 60,
-    "SmartRecruiters": 57,
+    "SmartRecruiters": 56,
     "University of Florida": 1,
     "AcademicJobsOnline": 1
   },
@@ -34,7 +34,7 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 416,
+      "count": 413,
       "ok": true,
       "note": "9/10 searches responded"
     },
@@ -70,13 +70,13 @@
     },
     {
       "name": "SmartRecruiters ATS",
-      "count": 149,
+      "count": 148,
       "ok": true,
       "note": ""
     }
   ],
   "validation": {
-    "rejected_current_count": 141,
+    "rejected_current_count": 140,
     "rejected_old_count": 0,
     "recent_rejections": [
       {
@@ -152,12 +152,6 @@
         "reason": "title does not look like a job"
       },
       {
-        "title": "Packaging Op 3",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
-      },
-      {
         "title": "Infrastructure Lead",
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
@@ -201,6 +195,12 @@
       },
       {
         "title": "Production Technician 1",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
+      {
+        "title": "Independent Seed Advisor",
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
