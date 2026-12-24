@@ -1,14 +1,14 @@
 {
   "version": 8,
-  "last_updated": "2026-12-23T03:20:00.263937+00:00",
-  "job_count": 1391,
+  "last_updated": "2026-12-24T03:15:07.293436+00:00",
+  "job_count": 1386,
   "sector_counts": {
     "industry": 1331,
-    "academia": 60
+    "academia": 55
   },
   "source_counts": {
     "LinkedIn": 1279,
-    "HigherEdJobs": 58,
+    "HigherEdJobs": 53,
     "SmartRecruiters": 52,
     "University of Florida": 1,
     "AcademicJobsOnline": 1
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "note": ""
     },
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 411,
+      "count": 455,
       "ok": true,
-      "note": "9/10 searches responded"
+      "note": "10/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -70,15 +70,21 @@
     },
     {
       "name": "SmartRecruiters ATS",
-      "count": 145,
+      "count": 146,
       "ok": true,
       "note": ""
     }
   ],
   "validation": {
-    "rejected_current_count": 137,
+    "rejected_current_count": 138,
     "rejected_old_count": 0,
     "recent_rejections": [
+      {
+        "title": "Senior Automation Engineer",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
+      },
       {
         "title": "Golden Harvest Strategic Farm Partner",
         "domain": "jobs.smartrecruiters.com",
@@ -222,17 +228,10 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
-      },
-      {
-        "title": "Independent Seed Advisor",
-        "domain": "jobs.smartrecruiters.com",
-        "source": "SmartRecruiters",
-        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
-    "LinkedIn 'crop protection research scientist': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
