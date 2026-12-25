@@ -1,13 +1,13 @@
 {
   "version": 8,
-  "last_updated": "2026-12-24T03:15:07.293436+00:00",
-  "job_count": 1386,
+  "last_updated": "2026-12-25T03:06:34.802535+00:00",
+  "job_count": 1380,
   "sector_counts": {
-    "industry": 1331,
+    "industry": 1325,
     "academia": 55
   },
   "source_counts": {
-    "LinkedIn": 1279,
+    "LinkedIn": 1273,
     "HigherEdJobs": 53,
     "SmartRecruiters": 52,
     "University of Florida": 1,
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 0,
+      "count": 1,
       "ok": true,
       "note": ""
     },
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 455,
+      "count": 409,
       "ok": true,
-      "note": "10/10 searches responded"
+      "note": "9/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -232,6 +232,7 @@
     ]
   },
   "errors": [
+    "LinkedIn 'controlled environment agriculture scientist': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
