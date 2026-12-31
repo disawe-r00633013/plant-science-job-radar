@@ -1,15 +1,15 @@
 {
   "version": 8,
-  "last_updated": "2026-12-30T03:31:13.306415+00:00",
-  "job_count": 1345,
+  "last_updated": "2026-12-31T03:42:33.785344+00:00",
+  "job_count": 1330,
   "sector_counts": {
-    "industry": 1295,
+    "industry": 1280,
     "academia": 50
   },
   "source_counts": {
-    "LinkedIn": 1248,
+    "LinkedIn": 1234,
     "HigherEdJobs": 48,
-    "SmartRecruiters": 47,
+    "SmartRecruiters": 46,
     "University of Florida": 1,
     "AcademicJobsOnline": 1
   },
@@ -22,7 +22,7 @@
     },
     {
       "name": "HigherEdJobs direct",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "note": ""
     },
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 371,
+      "count": 227,
       "ok": true,
-      "note": "8/10 searches responded"
+      "note": "5/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -76,15 +76,9 @@
     }
   ],
   "validation": {
-    "rejected_current_count": 138,
+    "rejected_current_count": 137,
     "rejected_old_count": 0,
     "recent_rejections": [
-      {
-        "title": "Part-Time Lecturer Pool - Soil Science (AY 26/27)",
-        "domain": "higheredjobs.com",
-        "source": "HigherEdJobs",
-        "reason": "title does not look like a job"
-      },
       {
         "title": "Senior Automation Engineer",
         "domain": "jobs.smartrecruiters.com",
@@ -228,11 +222,20 @@
         "domain": "jobs.smartrecruiters.com",
         "source": "SmartRecruiters",
         "reason": "title does not look like a job"
+      },
+      {
+        "title": "Independent Seed Advisor",
+        "domain": "jobs.smartrecruiters.com",
+        "source": "SmartRecruiters",
+        "reason": "title does not look like a job"
       }
     ]
   },
   "errors": [
-    "LinkedIn 'field development scientist agriculture': HTTPError",
+    "LinkedIn 'plant pathology scientist': HTTPError",
+    "LinkedIn 'plant health scientist': HTTPError",
+    "LinkedIn 'biologicals scientist agriculture': HTTPError",
+    "LinkedIn 'biostimulant scientist': HTTPError",
     "LinkedIn 'product development scientist agriculture': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
