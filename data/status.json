@@ -1,14 +1,14 @@
 {
   "version": 8,
-  "last_updated": "2027-01-01T03:48:53.948528+00:00",
-  "job_count": 1310,
+  "last_updated": "2027-01-02T03:30:06.925378+00:00",
+  "job_count": 1305,
   "sector_counts": {
-    "industry": 1266,
-    "academia": 44
+    "industry": 1263,
+    "academia": 42
   },
   "source_counts": {
-    "LinkedIn": 1222,
-    "HigherEdJobs": 42,
+    "LinkedIn": 1219,
+    "HigherEdJobs": 40,
     "SmartRecruiters": 44,
     "University of Florida": 1,
     "AcademicJobsOnline": 1
@@ -34,9 +34,9 @@
     },
     {
       "name": "LinkedIn public search",
-      "count": 268,
+      "count": 370,
       "ok": true,
-      "note": "6/10 searches responded"
+      "note": "8/10 searches responded"
     },
     {
       "name": "Indeed public search",
@@ -232,10 +232,8 @@
     ]
   },
   "errors": [
-    "LinkedIn 'biostimulant scientist': HTTPError",
     "LinkedIn 'crop protection research scientist': HTTPError",
-    "LinkedIn 'field development scientist agriculture': HTTPError",
-    "LinkedIn 'product development scientist agriculture': HTTPError",
+    "LinkedIn 'horticulture research scientist': HTTPError",
     "Indeed 'plant pathology scientist': HTTPError",
     "Indeed 'biologicals scientist agriculture': HTTPError",
     "Indeed 'crop protection research scientist': HTTPError",
